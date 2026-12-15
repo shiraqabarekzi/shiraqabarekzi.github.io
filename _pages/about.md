@@ -15,6 +15,12 @@ redirect_from:
 
 ## دربارهٔ من
 **شیرآقا بارکزی** دانشجوی دکتری فیزیک مادهٔ چگال در دانشگاه بین‌المللی امام خمینی است. پژوهش او بر سنتز نانومواد دوبعدی مبتنی بر MXene به‌عنوان مادهٔ کاتدی باتری‌ها تمرکز دارد.
+## Publications
+
+**Optimization of silicon solar cell performance through RF magnetron sputtered WS₂ thin films: Effect of coating thickness on photovoltaic characteristics**
+S. Z. Mortazavi, S. A. Barekzi, A. Reyhani. *Advances in Energy Sciences and Technologies*, 2026.
+[Google Scholar](https://scholar.google.com/citations?user=9JoIme4AAAAJ)
+
 ## Conference Presentations
 
 **Performance of a MWCNT-Pd/Polyaniline Nanocomposite Electrode on Copper Sheet for Rechargeable Batteries**
