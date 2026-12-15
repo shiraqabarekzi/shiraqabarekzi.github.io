@@ -19,8 +19,7 @@ redirect_from:
 
 **Optimization of silicon solar cell performance through RF magnetron sputtered WS₂ thin films: Effect of coating thickness on photovoltaic characteristics**
 S. Z. Mortazavi, S. A. Barekzi, A. Reyhani. *Advances in Energy Sciences and Technologies*, 2026.
-[Google Scholar](https://scholar.google.com/citations?user=9JoIme4AAAAJ)
-
+DOI: [10.22060/aest.2026.26208.1012](https://doi.org/10.22060/aest.2026.26208.1012)
 ## Conference Presentations
 
 **Performance of a MWCNT-Pd/Polyaniline Nanocomposite Electrode on Copper Sheet for Rechargeable Batteries**
