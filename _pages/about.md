@@ -17,6 +17,8 @@ redirect_from:
 
 </div>
 
+<div style="text-align: justify; font-family: 'Times New Roman', Times, serif;" markdown="1">
+
 **Shiraqa Barekzi** was born in 1992 in Herat, Afghanistan. He is currently a PhD student in Condensed Matter Physics at Imam Khomeini International University (IKIU) in Qazvin, Iran, and a laboratory research collaborator in the university's Department of Physics.
 
 His research focuses on the synthesis and characterization of carbon nanostructures, graphene, carbon nanotubes (CNTs), and two-dimensional MXene materials, with the aim of developing electrode materials for advanced batteries and energy storage systems. His doctoral project concerns the synthesis of 2D nanomaterials, with MXene as a cathode material for batteries.
@@ -43,6 +45,8 @@ DOI: [10.22060/aest.2026.26208.1012](https://doi.org/10.22060/aest.2026.26208.10
 
 Oral presentation, 5th National Conference on Micro/Nanotechnology, Imam Khomeini International University, Qazvin, Iran, 16 September 2026.
 
+</div>
+
 <div dir="rtl" lang="fa" style="text-align: right;" markdown="1">
 
 **بررسی عملکرد الکترود نانوکامپوزیتی <span dir="ltr">MWCNT-Pd/Polyaniline</span> روی ورقه مس به منظور ساخت باتری قابل شارژ**
@@ -51,6 +55,10 @@ Oral presentation, 5th National Conference on Micro/Nanotechnology, Imam Khomein
 
 </div>
 
+<div style="text-align: justify; font-family: 'Times New Roman', Times, serif;" markdown="1">
+
 ## Contact
 
 **Email:** shiraqa.barekzi@edu.ikiu.ac.ir
+
+</div>
