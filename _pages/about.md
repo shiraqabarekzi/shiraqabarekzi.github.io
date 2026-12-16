@@ -6,15 +6,22 @@ redirect_from:
   - /about/
   - /about.html
 ---
-**Shiraqa Barekzi** is a PhD student in Condensed Matter Physics at Imam Khomeini International University.
+**Shiraqa Barekzi** was born in 1992 in Herat, Afghanistan. He is currently a PhD student in Condensed Matter Physics at Imam Khomeini International University (IKIU) in Qazvin, Iran, and a laboratory research collaborator in the university's Department of Physics.
+
+His research focuses on the synthesis and characterization of carbon nanostructures, graphene, carbon nanotubes (CNTs), and two-dimensional MXene materials, with the aim of developing electrode materials for advanced batteries and energy storage systems. His doctoral project concerns the synthesis of 2D nanomaterials, with MXene as a cathode material for batteries.
+
+His work centers on hybrid materials and nanostructures that increase energy storage capacity, improve electrical conductivity, facilitate ion and charge transport, and enhance the cycling stability of batteries. He is also interested in solar cells, photovoltaic technology, and advanced materials for energy conversion and storage.
 
 ## Research Interests
 - Synthesis of 2D nanomaterials (MXene)
 - Cathode materials for batteries
 - Electrochemical energy storage: batteries and supercapacitors
 
-## دربارهٔ من
-**شیرآقا بارکزی** دانشجوی دکتری فیزیک مادهٔ چگال در دانشگاه بین‌المللی امام خمینی است. پژوهش او بر سنتز نانومواد دوبعدی مبتنی بر MXene به‌عنوان مادهٔ کاتدی باتری‌ها تمرکز دارد.
+## **شیرآقا بارکزی** متولد سال ۱۹۹۲ و اهل ولایت هرات در افغانستان است. او اکنون دانشجوی دکتری فیزیک مادهٔ چگال در دانشگاه بین‌المللی امام خمینی (قزوین) و همکار پژوهشی آزمایشگاه گروه فیزیک این دانشگاه است.
+
+زمینهٔ پژوهشی او سنتز و شناسایی نانوساختارهای کربنی، گرافن، نانولوله‌های کربنی (CNTs) و مواد دوبعدی MXene با هدف توسعهٔ مواد الکترودی برای باتری‌های پیشرفته و سامانه‌های ذخیره‌سازی انرژی است. پروژهٔ دکتری او دربارهٔ سنتز نانومواد دوبعدی و کاربرد MXene به‌عنوان مادهٔ کاتدی در باتری‌هاست.
+
+تمرکز پژوهش‌های او بر مواد هیبریدی و نانوساختار برای افزایش ظرفیت ذخیره‌سازی انرژی، بهبود رسانایی الکتریکی، تسهیل انتقال یون و بار و ارتقای پایداری چرخه‌ای باتری‌هاست. همچنین به سلول‌های خورشیدی، فناوری فتوولتائیک و مواد نوین تبدیل و ذخیره‌سازی انرژی علاقه‌مند است.
 ## Publications
 
 **Optimization of silicon solar cell performance through RF magnetron sputtered WS₂ thin films: Effect of coating thickness on photovoltaic characteristics**
