@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-<div dir="rtl" lang="fa" style="text-align: right;" markdown="1">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+
+<div dir="rtl" lang="fa" style="text-align: right; font-family: 'Vazirmatn', Tahoma, sans-serif; line-height: 2.1; font-size: 1.05em; word-spacing: 0.05em;" markdown="1">
 
 **شیرآقا بارکزی** متولد سال ۱۹۹۲ و اهل ولایت هرات در افغانستان است. او اکنون دانشجوی دکتری فیزیک مادهٔ چگال در دانشگاه بین‌المللی امام خمینی (قزوین) و همکار پژوهشی آزمایشگاه گروه فیزیک این دانشگاه است.
 
@@ -47,7 +49,7 @@ Oral presentation, 5th National Conference on Micro/Nanotechnology, Imam Khomein
 
 </div>
 
-<div dir="rtl" lang="fa" style="text-align: right;" markdown="1">
+<div dir="rtl" lang="fa" style="text-align: right; font-family: 'Vazirmatn', Tahoma, sans-serif; line-height: 2.1; font-size: 1.05em; word-spacing: 0.05em;" markdown="1">
 
 **بررسی عملکرد الکترود نانوکامپوزیتی <span dir="ltr">MWCNT-Pd/Polyaniline</span> روی ورقه مس به منظور ساخت باتری قابل شارژ**
 
